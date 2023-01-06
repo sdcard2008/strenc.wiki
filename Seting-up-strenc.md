@@ -13,3 +13,5 @@ After installing strenc , the first thing to do is create a keys.json file.This 
 > Option `-config setup` : Set up a basic config file
 
 > Option `-config [settings]` : Change a specific setting. Should be in this format - [SECTION/setting]
+
+This will create a file called strenconf.ini containing a few options.One of them is for showing log. Enable it for log messages
